@@ -1,0 +1,26 @@
+def display_menu() -> None:
+    """Displays the landing menu of the program"""
+    print("\n===== Spend =====")
+    print("1. Log an expense")
+    print("2. Log an income")
+    print("3. View report")
+    print("4. Quit")
+    print("\n")
+    print("Spend: What would you like to do today?\n")
+
+
+while True:
+    display_menu()
+    user_input: str = input()
+
+    if user_input == "1":
+        print("\nSpend: Feature in development!")
+    elif user_input == "2":
+        print("\nSpend: Feature in development!")
+    elif user_input == "3":
+        print("\nSpend: Feature in development!")
+    elif user_input == "4":
+        print("\nSpend: See you again!")
+        break
+    else:
+        print("\nSpend: Invalid input!")
