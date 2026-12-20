@@ -1,3 +1,6 @@
+from tracker import get_expense, get_total_expense
+
+
 def display_menu() -> None:
     """Displays the landing menu of the program"""
     print("\n===== Spend =====")
@@ -14,11 +17,11 @@ while True:
     user_input: str = input("> ")
 
     if user_input == "1":
-        print("\nSpend: Feature in development!")
+        get_expense()
     elif user_input == "2":
         print("\nSpend: Feature in development!")
     elif user_input == "3":
-        print("\nSpend: Feature in development!")
+        print(get_total_expense())
     elif user_input == "4":
         print("\nSpend: See you again!")
         break
