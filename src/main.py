@@ -6,12 +6,12 @@ def display_menu() -> None:
     print("3. View report")
     print("4. Quit")
     print("\n")
-    print("Spend: What would you like to do today?\n")
+    print("Spend: What would you like to do today?")
 
 
 while True:
     display_menu()
-    user_input: str = input()
+    user_input: str = input("> ")
 
     if user_input == "1":
         print("\nSpend: Feature in development!")

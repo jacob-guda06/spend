@@ -37,7 +37,7 @@ Now I want to categorize these based on what could be done first. So I want to o
 
 ### Plan
 
-- [ ] 1. Menu / landing screen
+- [x] 1. Menu / landing screen
 - [ ] 2. Log expenses (amount + date), print the total
 - [ ] 3. Log income
 - [ ] 4. Budget from weekly or monthly income (user chooses)
