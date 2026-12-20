@@ -27,9 +27,22 @@ I've created a plan for the project so far today:
 
 Now I want to categorize these based on what could be done first. So I want to order the features.
 
-1. Logging Expenses, Income, and Calculation of Budget based on either a weekly income or monthly income (the user chooses).
-2. Being able to keep track of time.
-3. The ability to categorize the expenses. By default there would be two: Category, Need or Want
-4. Implementation of the 50/30/20 rule. (50% on needs, 30% on wants, 20% on savings)
-5. Being able to check whether Savings has already been taken accounted for in the month. This means the program should display the savings amount due for the month as well.
-6. Implementation of a database.
+1. Create a Homescreen or a landing for the program first
+2. Logging Expenses, Income, and Calculation of Budget based on either a weekly income or monthly income (the user chooses).
+3. Being able to keep track of time.
+4. The ability to categorize the expenses. By default there would be two: Category, Need or Want
+5. Implementation of the 50/30/20 rule. (50% on needs, 30% on wants, 20% on savings)
+6. Being able to check whether Savings has already been taken accounted for in the month. This means the program should display the savings amount due for the month as well.
+7. Implementation of a database.
+
+### Plan
+
+- [ ] 1. Menu / landing screen
+- [ ] 2. Log expenses (amount + date), print the total
+- [ ] 3. Log income
+- [ ] 4. Budget from weekly or monthly income (user chooses)
+- [ ] 5. Dates: filter by week / month
+- [ ] 6. Categories: category + need/want
+- [ ] 7. 50/30/20 rule
+- [ ] 8. Savings check + savings amount due for the month
+- [ ] 9. Database
