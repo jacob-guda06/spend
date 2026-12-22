@@ -1,4 +1,10 @@
-from tracker import get_expense, get_total_expense
+from tracker import (
+    get_expense,
+    get_income,
+    get_net_income,
+    get_total_expense,
+    get_total_income,
+)
 
 
 def display_menu() -> None:
@@ -19,9 +25,11 @@ while True:
     if user_input == "1":
         get_expense()
     elif user_input == "2":
-        print("\nSpend: Feature in development!")
+        get_income()
     elif user_input == "3":
         print(get_total_expense())
+        print(get_total_income())
+        print(get_net_income())
     elif user_input == "4":
         print("\nSpend: See you again!")
         break
