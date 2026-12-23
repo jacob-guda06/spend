@@ -46,3 +46,7 @@ Now I want to categorize these based on what could be done first. So I want to o
 - [ ] 7. 50/30/20 rule
 - [ ] 8. Savings check + savings amount due for the month
 - [ ] 9. Database
+
+## December 22, 2026
+
+- Finish implementing the 3rd step of the inital plan.

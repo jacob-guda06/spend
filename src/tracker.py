@@ -36,7 +36,7 @@ def get_total_income() -> float:
     return total_incomes
 
 
-# Get total
+# Get total net income
 def get_net_income() -> float:
     """Gets the total net income by taking into account expenses"""
     total_incomes: float = get_total_income()
