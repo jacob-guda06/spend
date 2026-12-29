@@ -9,5 +9,6 @@ for expense in expenses:
     category: str = expense["category"]
     total_expenses[category] = total_expenses.get(category, 0) + expense["amount"]
 
+# test
 print(total_expenses)
 print(expenses)
